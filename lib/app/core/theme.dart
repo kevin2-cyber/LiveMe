@@ -1,13 +1,12 @@
-import 'package:flutter/material.dart';
 
-//  dark theme
-ThemeData kDarkTheme = ThemeData(
-  brightness: Brightness.dark,
-  visualDensity: VisualDensity.adaptivePlatformDensity,
-);
+import 'package:flutter/cupertino.dart';
 
-// light theme
-ThemeData kLightTheme = ThemeData(
-  brightness: Brightness.light,
-  visualDensity: VisualDensity.adaptivePlatformDensity,
-);
+  // dark theme
+  CupertinoThemeData kDarkTheme = const CupertinoThemeData(
+    brightness: Brightness.dark,
+  );
+
+  // light theme
+  CupertinoThemeData kLightTheme = const CupertinoThemeData(
+    brightness: Brightness.light,
+  );

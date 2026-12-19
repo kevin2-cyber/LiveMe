@@ -1,4 +1,5 @@
-class AppAssets{
+
+class Assets {
 
   // Icons
   static String kCommentDarkIcon = 'assets/icons/comment_dark.png';
@@ -7,7 +8,7 @@ class AppAssets{
   static String kBellIcon = 'assets/icons/bell.png';
   static String kNewsIcon = 'assets/icons/news.png';
   static String kProfileIcon = 'assets/icons/profile.png';
-  static String kCameraICon = 'assets/icons/camera.png';
+  static String kCameraIcon = 'assets/icons/camera.png';
   static String kVideoIcon = 'assets/icons/play.png';
   static String kHomeIcon = 'assets/icons/home.png';
   static String kEventIcon = 'assets/icons/event.png';
@@ -25,7 +26,6 @@ class AppAssets{
   static String kSecurityIcon = 'assets/icons/security.png';
   static String kSettingsIcon = 'assets/icons/settings.png';
   static String kSharingIcon = 'assets/icons/sharing.png';
-  static String kAwardVector = 'assets/icons/award_vector.png';
   static String kDollarIcon = 'assets/icons/dollar.png';
   static String kPrizeIcon = 'assets/icons/prize.png';
   static String kGlyph = 'assets/icons/glyph.png';
@@ -37,6 +37,9 @@ class AppAssets{
   static String kChevronUp = 'assets/icons/chevron_up.png';
   static String kFollowIcon = 'assets/icons/follow.png';
   static String kGiftIcon = 'assets/icons/gift.png';
+
+  // Vectors
+  static String kAwardVector = 'assets/icons/award_vector.png';
 
   // Images
   static String kWelcomeBg = 'assets/images/welcome_bg.jpeg';
@@ -57,7 +60,7 @@ class AppAssets{
   static String kJumpAvatar = 'assets/images/jump.png';
   static String kProfileAvatar = 'assets/images/profile_image_un.png';
   static String kListAvatar = 'assets/images/circular_list.png';
-  static String kListAvatar1 = 'assets/images/circular_list_1.png';
+  static String kListAvatarUn = 'assets/images/circular_list_1.png';
   static String kStreamingAvatar = 'assets/images/streaming_icon.png';
   static String kPhilipeAvatar = 'assets/images/philipe.png';
   static String jason = 'assets/images/jason.png';
@@ -77,5 +80,4 @@ class AppAssets{
   static String kEmojiUn = 'assets/icons/smile_f.png';
   static String kEmojiD = 'assets/icons/nerd.png';
   static String kEmojiT = 'assets/icons/noto.png';
-
 }
